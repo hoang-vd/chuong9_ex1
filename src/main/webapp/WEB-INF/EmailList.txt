@@ -1,0 +1,4 @@
+aaaa@gmail.com|aaa|
+qqqq@gmail.com|fname|lname
+aaaa@gmail.com|aa|aaaa
+aaa@gmail.com|aa|gg
